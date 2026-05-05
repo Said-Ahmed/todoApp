@@ -50,7 +50,6 @@ alembic/versions/
 
 # Игнорировать файлы зависимостей (если используется Poetry)
 poetry.lock
-pyproject.toml
 
 # Игнорировать файлы зависимостей (если используется Pipenv)
 Pipfile
